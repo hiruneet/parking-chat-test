@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>駐車場AIサポートセンター - チャットテスト</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        h2 {
+            color: #667eea;
+            text-align: center;
+            font-weight: 300;
+            margin-bottom: 40px;
+        }
+        .card {
+            background-color: #f8f9fa;
+            padding: 25px;
+            border-radius: 12px;
+            margin: 25px 0;
+            border-left: 5px solid #667eea;
+        }
+        .card h3 {
+            color: #667eea;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .instructions {
+            line-height: 1.8;
+            color: #555;
+        }
+        .instructions ol, .instructions ul {
+            padding-left: 25px;
+        }
+        .instructions li {
+            margin: 12px 0;
+        }
+        .scenario {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            border: 1px solid #e0e0e0;
+        }
+        .scenario strong {
+            color: #667eea;
+        }
+        .emoji {
+            font-size: 1.2em;
+        }
+        .footer {
+            text-align: center;
+            color: #999;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+    </style>
+    
+    <!-- Amazon Connect Chat Widget Script -->
+    <script type="text/javascript">
+      (function(w, d, x, id){
+        s=d.createElement('script');
+        s.src='https://parkingai-demo.my.connect.aws/connectwidget/static/amazon-connect-chat-interface-client.js';
+        s.async=1;
+        s.id=id;
+        d.getElementsByTagName('head')[0].appendChild(s);
+        w[x] =  w[x] || function() { (w[x].ac = w[x].ac || []).push(arguments) };
+      })(window, document, 'amazon_connect', '7c0f8533-f39f-4093-964a-2f8d7d226877');
+      amazon_connect('styles', { iconType: 'CHAT_VOICE', openChat: { color: '#ffffff', backgroundColor: '#123456' }, closeChat: { color: '#ffffff', backgroundColor: '#123456'} });
+      amazon_connect('snippetId', 'QVFJREFIaEFpZC9qKzF2OGFUT3pGdzRueCtKR2w1QmV1RmxLV3d2TVIzUEs2d1ZwVlFHaThtdytQWmt0YUJEQ1ltVEVvcHdHQUFBQWJqQnNCZ2txaGtpRzl3MEJCd2FnWHpCZEFnRUFNRmdHQ1NxR1NJYjNEUUVIQVRBZUJnbGdoa2dCWlFNRUFTNHdFUVFNR3FaeTJwejUxK1FKNE1hS0FnRVFnQ3VQSTg2ejJGWlZoWGg3dG04VWhvclplRDVsdzYzS2xhUU8rTFRXNkxGNDZvMmVGbm55d21WS2NEM0o6OmxYWUJRc2IrZC9pZnJKNkF0NEN5NDE2dnVTTE9kYndQb1phMkJ1bmFMTktzcjR6UVB4WktuZys4MXVXZ1dJQ0Zhc2N6TEs2aVpJT1pTb3hMT2pYL0w0K1JvclRhaXFuU1lrS0ZlczdhQjN1MnY3TVQwaDc5L0t1bm9xTlQrNEp5T1E1dXFEU0QyZUQ2ckxnMnE3UW9PTjRYMzU2d25uQT0=');
+      amazon_connect('supportedMessagingContentTypes', [ 'text/plain', 'text/markdown', 'application/vnd.amazonaws.connect.message.interactive', 'application/vnd.amazonaws.connect.message.interactive.response' ]);
+    </script>
+</head>
+<body>
+    <div class="container">
+        <h1>🚗 駐車場AIサポートセンター</h1>
+        <h2>チャットテストページ</h2>
+        
+        <div class="card">
+            <h3><span class="emoji">📝</span>テスト手順</h3>
+            <div class="instructions">
+                <ol>
+                    <li>画面右下のチャットアイコンをクリックしてください</li>
+                    <li>駐車場番号を入力してください（例: <strong>1234</strong>）</li>
+                    <li>質問を入力してください</li>
+                    <li>AIの応答を確認してください</li>
+                </ol>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h3><span class="emoji">🧪</span>テストシナリオ</h3>
+            <div class="instructions">
+                <div class="scenario">
+                    <p><strong>シナリオ1: 料金確認</strong></p>
+                    <ul>
+                        <li>駐車場番号: <code>1234</code></li>
+                        <li>質問: 「料金が知りたい」</li>
+                        <li>AIの質問: 「何時間駐車される予定ですか？」</li>
+                        <li>回答: 「3」または「3時間」</li>
+                    </ul>
+                </div>
+                
+                <div class="scenario">
+                    <p><strong>シナリオ2: 精算トラブル</strong></p>
+                    <ul>
+                        <li>駐車場番号: <code>1234</code></li>
+                        <li>質問: 「精算機が使えません」</li>
+                    </ul>
+                </div>
+                
+                <div class="scenario">
+                    <p><strong>シナリオ3: 一般的な質問</strong></p>
+                    <ul>
+                        <li>駐車場番号: <code>1234</code></li>
+                        <li>質問: 「営業時間を教えてください」</li>
+                    </ul>
+                </div>
+                
+                <div class="scenario">
+                    <p><strong>シナリオ4: 有人転送</strong></p>
+                    <ul>
+                        <li>駐車場番号: <code>1234</code></li>
+                        <li>質問: 「オペレーターと話したい」</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h3><span class="emoji">💡</span>注意事項</h3>
+            <div class="instructions">
+                <ul>
+                    <li>チャットウィジェットが表示されない場合は、ページを再読み込みしてください</li>
+                    <li>応答に時間がかかる場合があります（10-30秒程度）</li>
+                    <li>テスト環境のため、実際のオペレーター転送は機能しない可能性があります</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Amazon Connect チャットテスト環境</p>
+        </div>
+    </div>
+</body>
+</html>
