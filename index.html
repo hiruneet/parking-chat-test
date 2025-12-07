@@ -79,18 +79,18 @@
     
     <!-- Amazon Connect Chat Widget Script -->
     <script type="text/javascript">
-      (function(w, d, x, id){
-        s=d.createElement('script');
-        s.src='https://parkingai-demo.my.connect.aws/connectwidget/static/amazon-connect-chat-interface-client.js';
-        s.async=1;
-        s.id=id;
-        d.getElementsByTagName('head')[0].appendChild(s);
-        w[x] =  w[x] || function() { (w[x].ac = w[x].ac || []).push(arguments) };
-      })(window, document, 'amazon_connect', '7c0f8533-f39f-4093-964a-2f8d7d226877');
-      amazon_connect('styles', { iconType: 'CHAT_VOICE', openChat: { color: '#ffffff', backgroundColor: '#123456' }, closeChat: { color: '#ffffff', backgroundColor: '#123456'} });
-      amazon_connect('snippetId', 'QVFJREFIaEFpZC9qKzF2OGFUT3pGdzRueCtKR2w1QmV1RmxLV3d2TVIzUEs2d1ZwVlFHaThtdytQWmt0YUJEQ1ltVEVvcHdHQUFBQWJqQnNCZ2txaGtpRzl3MEJCd2FnWHpCZEFnRUFNRmdHQ1NxR1NJYjNEUUVIQVRBZUJnbGdoa2dCWlFNRUFTNHdFUVFNR3FaeTJwejUxK1FKNE1hS0FnRVFnQ3VQSTg2ejJGWlZoWGg3dG04VWhvclplRDVsdzYzS2xhUU8rTFRXNkxGNDZvMmVGbm55d21WS2NEM0o6OmxYWUJRc2IrZC9pZnJKNkF0NEN5NDE2dnVTTE9kYndQb1phMkJ1bmFMTktzcjR6UVB4WktuZys4MXVXZ1dJQ0Zhc2N6TEs2aVpJT1pTb3hMT2pYL0w0K1JvclRhaXFuU1lrS0ZlczdhQjN1MnY3TVQwaDc5L0t1bm9xTlQrNEp5T1E1dXFEU0QyZUQ2ckxnMnE3UW9PTjRYMzU2d25uQT0=');
-      amazon_connect('supportedMessagingContentTypes', [ 'text/plain', 'text/markdown', 'application/vnd.amazonaws.connect.message.interactive', 'application/vnd.amazonaws.connect.message.interactive.response' ]);
-    </script>
+  (function(w, d, x, id){
+    s=d.createElement('script');
+    s.src='https://parkingai-demo.my.connect.aws/connectwidget/static/amazon-connect-chat-interface-client.js';
+    s.async=1;
+    s.id=id;
+    d.getElementsByTagName('head')[0].appendChild(s);
+    w[x] =  w[x] || function() { (w[x].ac = w[x].ac || []).push(arguments) };
+  })(window, document, 'amazon_connect', '7c0f8533-f39f-4093-964a-2f8d7d226877');
+  amazon_connect('styles', { iconType: 'CHAT', openChat: { color: '#ffffff', backgroundColor: '#123456' }, closeChat: { color: '#ffffff', backgroundColor: '#123456'} });
+  amazon_connect('snippetId', 'QVFJREFIaEFpZC9qKzF2OGFUT3pGdzRueCtKR2w1QmV1RmxLV3d2TVIzUEs2d1ZwVlFHaThtdytQWmt0YUJEQ1ltVEVvcHdHQUFBQWJqQnNCZ2txaGtpRzl3MEJCd2FnWHpCZEFnRUFNRmdHQ1NxR1NJYjNEUUVIQVRBZUJnbGdoa2dCWlFNRUFTNHdFUVFNR3FaeTJwejUxK1FKNE1hS0FnRVFnQ3VQSTg2ejJGWlZoWGg3dG04VWhvclplRDVsdzYzS2xhUU8rTFRXNkxGNDZvMmVGbm55d21WS2NEM0o6OmxYWUJRc2IrZC9pZnJKNkF0NEN5NDE2dnVTTE9kYndQb1phMkJ1bmFMTktzcjR6UVB4WktuZys4MXVXZ1dJQ0Zhc2N6TEs2aVpJT1pTb3hMT2pYL0w0K1JvclRhaXFuU1lrS0ZlczdhQjN1MnY3TVQwaDc5L0t1bm9xTlQrNEp5T1E1dXFEU0QyZUQ2ckxnMnE3UW9PTjRYMzU2d25uQT0=');
+  amazon_connect('supportedMessagingContentTypes', [ 'text/plain', 'text/markdown', 'application/vnd.amazonaws.connect.message.interactive', 'application/vnd.amazonaws.connect.message.interactive.response' ]);
+</script>
 </head>
 <body>
     <div class="container">
